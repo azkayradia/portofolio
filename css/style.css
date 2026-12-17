@@ -1,0 +1,334 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  color: #18181b;
+  line-height: 1.6;
+}
+
+.menu-atas {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.navigasi {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.navigasi a {
+  text-decoration: none;
+  color: #18181b;
+  white-space: nowrap;
+}
+
+.pill-menu {
+  background-color: #ffffff;
+  padding: 6px 14px;
+  border-radius: 50px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.welcome {
+  padding: 10px 20px 30px;
+}
+
+.kubah-kuning {
+  max-width: 960px;
+  margin: 0 auto;
+  background-color: #fbf39c;
+  border-radius: 260px 260px 28px 28px;
+  padding: 85px 24px 50px;
+  text-align: center;
+}
+
+.label-kecil {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 6px;
+}
+
+.kubah-kuning h1 {
+  font-size: 56px;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.baris-tahun {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.panah-kuning {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.pil-tahun {
+  background-color: #ffffff;
+  padding: 6px 22px;
+  border-radius: 50px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.scroll-teks {
+  margin-top: 45px;
+  font-size: 12px;
+  color: #52525b;
+}
+
+.bagian-kuning {
+  background-color: #fbf39c;
+  padding: 55px 20px;
+}
+
+.bagian-putih {
+  background-color: #ffffff;
+  padding: 55px 20px;
+}
+
+.wadah {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.dua-kolom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 36px;
+}
+
+.teks-identitas {
+  flex: 1;
+}
+
+.salam-kecil {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.teks-identitas h2 {
+  font-size: 40px;
+  font-weight: 900;
+  margin-bottom: 12px;
+}
+
+.teks-identitas p {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #27272a;
+}
+
+.aksi-baris {
+  margin-top: 18px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.pil-putih {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #18181b;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.link-tegas {
+  color: #18181b;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+  border-bottom: 2px solid #18181b;
+}
+
+.kartu-foto {
+  position: relative;
+  width: 260px;
+  background-color: #ffffff;
+  border-radius: 22px;
+  padding: 14px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.06);
+}
+
+.kartu-foto img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 16px;
+  display: block;
+}
+
+.badge-kanan {
+  position: absolute;
+  top: 28px;
+  right: -12px;
+  background-color: #ffffff;
+  padding: 5px 14px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.nama-kartu {
+  margin-top: 12px;
+  font-size: 15px;
+}
+
+.sub-kartu {
+  font-size: 12px;
+  color: #71717a;
+}
+
+.judul-bagian {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.daftar-kartu {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.daftar-kartu-empat {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.kartu {
+  background-color: #fefce8;
+  border: 1px solid #e4e4e7;
+  border-radius: 18px;
+  padding: 20px;
+  
+
+  
+}
+
+.kartu-putih {
+  background-color: #ffffff;
+  border: 1px solid #e4e4e7;
+}
+
+.kartu h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.kartu p {
+  font-size: 13px;
+  color: #52525b;
+}
+
+
+
+.kartu-projek {
+  background-color: #ffffff;
+  border: 1px solid #e4e4e7;
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 14px;
+}
+
+.kartu-projek:last-child {
+  margin-bottom: 0;
+}
+
+.kartu-projek h3 {
+  font-size: 17px;
+  margin-bottom: 6px;
+}
+
+.kartu-projek p {
+  font-size: 14px;
+  color: #52525b;
+  margin-bottom: 12px;
+}
+
+.teks-kontak {
+  font-size: 14px;
+  color: #27272a;
+}
+
+.pil-kuning {
+  display: inline-block;
+  background-color: #fbf39c;
+  color: #18181b;
+  text-decoration: none;
+  padding: 9px 18px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.footer {
+  text-align: center;
+  padding: 24px 20px;
+  font-size: 13px;
+  color: #71717a;
+}
+
+@media (max-width: 768px) {
+  .menu-atas {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .navigasi {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .dua-kolom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .aksi-baris {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .daftar-kartu,
+  .daftar-kartu-empat {
+    grid-template-columns: 1fr;
+  }
+
+  .kubah-kuning {
+    border-radius: 120px 120px 24px 24px;
+    padding-top: 60px;
+  }
+
+  .kubah-kuning h1 {
+    font-size: 40px;
+  }
+}
